@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Speak-to-Report</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <header>
+    <h1>Speak-to-Report</h1>
+    <div class="header-actions">
+      <select id="lang" aria-label="Language">
+        <option value="hi">हिन्दी</option>
+        <option value="en">English</option>
+        <option disabled>मराठी (Coming soon)</option>
+        <option disabled>বাংলা (Coming soon)</option>
+        <option disabled>தமிழ் (Coming soon)</option>
+        <option disabled>తెలుగు (Coming soon)</option>
+        <option disabled>ಕನ್ನಡ (Coming soon)</option>
+        <option disabled>മലയാളം (Coming soon)</option>
+        <option disabled>ગુજરાતી (Coming soon)</option>
+        <option disabled>ਪੰਜਾਬੀ (Coming soon)</option>
+        <option disabled>ଓଡ଼ିଆ (Coming soon)</option>
+      </select>
+      <a href="/officer" class="link">Officer view</a>
+    </div>
+  </header>
+
+  <main>
+    <div id="banner" class="banner" hidden></div>
+
+    <section class="stage">
+      <button id="mic" class="mic" aria-label="Speak">🎤</button>
+      <div id="state" class="state">Ready</div>
+      <p id="hint" class="hint"></p>
+      <p id="loc" class="loc"></p>
+      <div id="live" class="live"></div>
+    </section>
+
+    <section id="yn" class="yn" hidden>
+      <button id="yes" class="big yes"></button>
+      <button id="no" class="big no"></button>
+    </section>
+
+    <section class="typed">
+      <input id="typed" type="text" autocomplete="off">
+      <button id="send" class="small"></button>
+    </section>
+
+    <section id="card" class="card" hidden>
+      <div class="card-top"><span id="cat-icon" class="cat-icon"></span><span id="urgency" class="badge"></span></div>
+      <div id="summary" class="summary"></div>
+      <div id="dept" class="dept"></div>
+      <div id="cloc" class="dept"></div>
+      <div id="cid" class="cid" hidden></div>
+    </section>
+
+    <section id="chat" class="chat" aria-live="polite"></section>
+
+    <section class="actions">
+      <button id="check" class="secondary"></button>
+      <div class="samples"><span id="samples-label"></span>
+        <button class="small" data-sample="hi">हिन्दी</button>
+        <button class="small" data-sample="en">English</button>
+      </div>
+    </section>
+  </main>
+
+  <footer>Prototype: not connected to any government system.</footer>
+  <script src="/static/app.js"></script>
+</body>
+</html>

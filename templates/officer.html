@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Officer dashboard | Speak-to-Report</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.css">
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body class="wide">
+  <header>
+    <h1>Officer dashboard</h1>
+    <div class="header-actions"><a href="/" class="link">Citizen app</a></div>
+  </header>
+  <main>
+    <section class="stats">
+      <div class="stat"><b id="s-total">0</b><span>Total</span></div>
+      <div class="stat"><b id="s-high">0</b><span>High urgency</span></div>
+      <div class="stat"><b id="s-new">0</b><span>New</span></div>
+      <div class="stat"><b id="s-done">0</b><span>Resolved</span></div>
+    </section>
+
+    <section class="filters">
+      <label>Category
+        <select id="f-cat"><option value="">All</option><option>road</option><option>streetlight</option>
+          <option>garbage</option><option>water</option><option>other</option></select></label>
+      <label>Urgency
+        <select id="f-urg"><option value="">All</option><option>high</option><option>medium</option><option>low</option></select></label>
+      <label>Language
+        <select id="f-lang"><option value="">All</option><option value="hi">Hindi</option><option value="en">English</option></select></label>
+      <label>Status
+        <select id="f-status"><option value="">All</option><option>New</option><option>In progress</option><option>Resolved</option></select></label>
+    </section>
+
+    <div id="map" class="map"><p class="muted map-fallback">The map needs an internet connection to load.</p></div>
+
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>ID</th><th>Category</th><th>Summary</th><th>Original</th><th>Lang</th>
+          <th>Urgency</th><th>Location</th><th>Time</th><th>Status</th><th>Assigned to</th><th>Note for citizen</th></tr></thead>
+        <tbody id="rows"></tbody>
+      </table>
+    </div>
+  </main>
+  <footer>Prototype: not connected to any government system.</footer>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.js"></script>
+  <script src="/static/officer.js"></script>
+</body>
+</html>
