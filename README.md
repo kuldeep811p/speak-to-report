@@ -102,6 +102,9 @@ python -m unittest discover -s tests -v
 - The language is chosen with the picker; automatic language detection is planned.
 - Keyword rules miss unusual wording; the optional AI model improves this.
 - Speech recognition accuracy depends on the browser, noise and accent.
+- No login in this prototype: anyone who can open the app can also open the officer page at /officer. Officer login and roles are planned.
+- Complaint data is kept in memory and resets when the app restarts. A database is planned.
+- Complaint IDs are sequential, and the status check works for any ID. Random IDs are planned.
 - Prototype only: not connected to any government system.
 
 ## Project layout
